@@ -20,8 +20,8 @@ flowchart TB
 | --- | --- | --- |
 | **Project Board** | [Project #70 ("Geothermal Reactor")](https://github.com/orgs/Colorado-Startups/projects/70) | 14 session-sized mini-plan cards (`Ideas`, `Next`, `Doing`, `Done` + `P0` to `P3`) |
 | **GitHub Discussions** | [Discussions (#1 to #4)](https://github.com/Colorado-Startups/geothermal-reactor/discussions) | Announcements, architecture ideas, research Q&A, and CAD/3D showcases |
-| **GitHub Issues** | [Issues (#5 to #8+)](https://github.com/Colorado-Startups/geothermal-reactor/issues) | Off-board bounded bugs, fact verifications, and tooling fixes |
-| **Wiki** | [Wiki](https://github.com/Colorado-Startups/geothermal-reactor/wiki) | Mirrored from [`wiki/`](wiki/Home.md) once the first page is initialized in GitHub |
+| **GitHub Issues** | [Issues (#5 to #8, #11)](https://github.com/Colorado-Startups/geothermal-reactor/issues) | Off-board bounded bugs, fact verifications, and tooling fixes |
+| **Wiki** | [Wiki](https://github.com/Colorado-Startups/geothermal-reactor/wiki) | Mirrored live from [`wiki/`](wiki/Home.md) via `.github/workflows/wiki.yml` |
 | **Master Plan & Tasks** | [`00_project_system/tasks.md`](00_project_system/tasks.md) | Canonical ledger linking Board #70, Discussions, and Issues |
 | **Parent Region** | [Colorado-Startups/therma-mesa](https://github.com/Colorado-Startups/therma-mesa) | Durango, Bayfield, Ignacio, Florida Mesa, and Pagosa Springs |
 
