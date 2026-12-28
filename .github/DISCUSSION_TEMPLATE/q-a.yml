@@ -1,0 +1,14 @@
+title: "Question: "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Ask about geology, thermodynamics, open tools (GEOPHIRES-X, OpenGeoSys, CoolProp, build123d), or how to contribute.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What you already read or tried
+      description: Files, links, commands, or outputs. Never paste a token or key.

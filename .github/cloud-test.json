@@ -1,0 +1,21 @@
+{
+  "$comment": "Allowlisted commands for .github/workflows/cloud-test.yml. Cloud first, local small. Hardware/simulation jobs (build123d, CoolProp, GEOPHIRES-X@aa77e51bdbd921046855f99ed0ed7f21efbc88b5, ogs) are added once 03_hardware/ lands.",
+  "version": 1,
+  "scripts": {
+    "selftests": {
+      "$comment": "All deterministic gate self-tests plus repository integrity check.",
+      "before": [
+        ["python3", "04_tools/voice_lint.py", "--self-test"],
+        ["python3", "04_tools/check_repo_integrity.py", "--self-test"],
+        ["python3", "04_tools/check_repo_integrity.py"],
+        ["bash", ".claude/hooks/pm-check-voice.sh", "--self-test"],
+        ["bash", ".claude/hooks/pm-guard-bypass.sh", "--self-test"]
+      ],
+      "run": ["bash", ".githooks/pre-commit", "--self-test"]
+    },
+    "integrity": {
+      "$comment": "Check required files, #001970 navy ink floor, zero-CDN viewer policy, and required 2-line footer.",
+      "run": ["python3", "04_tools/check_repo_integrity.py"]
+    }
+  }
+}

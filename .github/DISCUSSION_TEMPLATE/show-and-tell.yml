@@ -1,0 +1,16 @@
+title: "Showcase: "
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What you built or modeled
+      description: CAD assemblies, Blender cutaways, CoolProp/GEOPHIRES-X sims, or speculative concepts (clearly labeled Clock 3 / fiction).
+    validations:
+      required: true
+  - type: textarea
+    id: license_and_tools
+    attributes:
+      label: Tools and license
+      description: Open-source tools used ($0 spend) and confirmation of CC0 1.0 / 0BSD compatibility.
+    validations:
+      required: true
