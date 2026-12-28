@@ -5,7 +5,7 @@
 ```mermaid
 flowchart LR
   BOARD["Project Board #70<br/>14 mini-plan cards"] --> PR["Branch + Signed Commit<br/>CI + Pinned-SHA Review"]
-  ISSUES["GitHub Issues (Off-Board)<br/>#5-#8 bounded quick fixes"] --> PR
+  ISSUES["GitHub Issues (Off-Board)<br/>#5-#8, #11 bounded quick fixes"] --> PR
   PR --> DONE["Merged to main<br/>Wiki + Pages"]
 ```
 
@@ -30,6 +30,7 @@ flowchart LR
 | [#6](https://github.com/Colorado-Startups/geothermal-reactor/issues/6) | Cloud CI smoke test for `CoolProp` & `GEOPHIRES-X@aa77e51` simulation starters | `tooling`, `good first issue`, `P2` |
 | [#7](https://github.com/Colorado-Startups/geothermal-reactor/issues/7) | Re-verify Colorado GETCO status after `2026-12-31` deadline and Q1 2027 milestones | `fact-correction`, `good first issue`, `P2` |
 | [#8](https://github.com/Colorado-Startups/geothermal-reactor/issues/8) | Automated WCAG 2.2 AA contrast & zero-console-error check in `pages.yml` once `viewer/` lands | `accessibility`, `tooling`, `P2` |
+| [#11](https://github.com/Colorado-Startups/geothermal-reactor/issues/11) | Enable GitHub Pages (`Actions` source) once `viewer/` PR merges | `tooling` |
 
 ## Seeded GitHub Discussions
 
@@ -43,4 +44,4 @@ flowchart LR
 | Date | Milestone | Outcome |
 | --- | --- | --- |
 | `2026-12-27` | Bootstrap & Ruleset (`a867e77`) | Public `Colorado-Startups/geothermal-reactor` initialized; Bastion CI + Ruleset `#30667285` (`ci / ci-ok`, `voice-check`, `secret scan`, `DCO`), Board `#70`, and Discussions `#1..#4` created |
-| `2026-12-27` | Plan, Vision, Gates & Wiki (`PR #12`) | Upgraded to `GeoCore` + Pod/Stack/Plant plan, full `01_vision/` dossier, `check_repo_integrity.py` (closes `#10`), `cloud-test.yml` (`python: "3.12"`), `pages.yml`, templates, 7 visual `wiki/` pages, 14 Board `#70` cards, and Issues `#5..#8` |
+| `2026-12-27` | Plan, Vision, Gates & Wiki (`PR #12`) | Upgraded to `GeoCore` + Pod/Stack/Plant plan, full `01_vision/` dossier, `check_repo_integrity.py` (closed `#10`), `cloud-test.yml` (`python: "3.12"`), `pages.yml`, templates, 7 visual `wiki/` pages mirrored live (`wiki.yml` run `52205908641`, closed `#9`), 14 Board `#70` cards, and open Issues `#5..#8, #11` |
