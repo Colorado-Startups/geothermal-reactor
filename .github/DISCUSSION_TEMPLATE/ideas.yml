@@ -1,0 +1,28 @@
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share one architecture, drilling, thermodynamic, cooling, storage, or community idea for **Geothermal Reactor**. Accepted ideas move onto [Project Board #70](https://github.com/orgs/Colorado-Startups/projects/70).
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: Which GeoCore subsystem or form factor (Pod, Stack, Plant) does this improve?
+    validations:
+      required: true
+  - type: dropdown
+    id: clock
+    attributes:
+      label: Three-Clock horizon
+      options:
+        - "Clock 1: Operating today (2026)"
+        - "Clock 2: Piloting or standing up (2026 to 2028)"
+        - "Clock 3: 5 to 20 year horizon (2031 to 2046)"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources or physics basis
+      description: Public https sources with read dates, or label as a design goal.

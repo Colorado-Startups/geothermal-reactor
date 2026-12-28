@@ -12,12 +12,15 @@ venv/
 
 # Local build outputs
 _pages/
+build/
 *.log
 local/
 
-# Heavy generated hardware / 3D intermediates (commit intentional curated releases only)
-03_hardware/**/*.gds
-03_hardware/**/*.oas
+# Heavy generated geothermal / CAD / 3D intermediates (commit intentional curated releases only)
+03_hardware/**/*.vtu
+03_hardware/**/*.vtk
+03_hardware/**/*.msh
 03_hardware/**/*.stl
 03_hardware/**/*.step
+03_hardware/**/*.glb
 03_hardware/**/*.h5
