@@ -68,7 +68,7 @@ Verified from `Colorado-Startups/brand` (`tokens/brand_tokens.yaml`, `v5.10.0` t
 | Alpenglow glow | `#FF9B5A` | 3D thermal/magma cutaway highlights and flow pulses |
 | Aspen gold ink | `#786101` | WCAG AA gold label text (5.98:1 on `#FFFFFF`) |
 | Aspen gold glow | `#FFD100` | Secondary 3D accent / turbine highlights |
-| Sunlit canvas | `#FFFFFF` / `#F6F7FB` | Page and 3D viewport background |
+| Sunlit canvas | `#FFFFFF` / `#F2F4F8` | Page (`light`) and surface (`surface`) background |
 
 ## AI and quantum-computing horizon multiplier
 

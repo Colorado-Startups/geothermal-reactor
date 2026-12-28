@@ -23,30 +23,39 @@ jobs:
   build:
     runs-on: ubuntu-slim
     timeout-minutes: 10
+    outputs:
+      has_viewer: ${{ steps.check.outputs.has_viewer }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
       - name: Verify viewer integrity and navy floor
+        id: check
         run: |
           python3 04_tools/check_repo_integrity.py --self-test
           python3 04_tools/check_repo_integrity.py
-          test -s viewer/index.html
+          if [ -s viewer/index.html ]; then
+            echo "has_viewer=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_viewer=false" >> "$GITHUB_OUTPUT"
+            echo "viewer/index.html not present yet; skipping Pages assembly until viewer/ lands." >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Assemble artifact
+        if: steps.check.outputs.has_viewer == 'true'
         run: |
           rm -rf _pages
           mkdir -p _pages
           cp -R viewer/. _pages/
 
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        if: steps.check.outputs.has_viewer == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           path: _pages
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: needs.build.outputs.has_viewer == 'true' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-slim
     timeout-minutes: 10

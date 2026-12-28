@@ -11,7 +11,7 @@ flowchart LR
 
 ## Active queue ([Project Board #70](https://github.com/orgs/Colorado-Startups/projects/70))
 
-- **1 Done (`P0`):** Foundation, Complete Plan, Vision, CC0 1.0 Licensing, Bastion CI & Ruleset (PR #1)
+- **1 Done (`P0`):** Foundation bootstrap (`a867e77`), Complete Plan, Vision, CC0 1.0 Licensing, Bastion CI & Ruleset (`PR #12`, closes `#10`)
 - **6 Next (`P1`):**
   - Author 10 Grand Engineering Challenges (`02_challenges/CH-01..CH-10`)
   - 3-Form-Factor Parametric CAD Pack (`build123d` `GeoCore` + Pod, Stack, Plant)
@@ -43,4 +43,4 @@ flowchart LR
 | Date | Milestone | Outcome |
 | --- | --- | --- |
 | `2026-12-27` | Bootstrap & Ruleset (`a867e77`) | Public `Colorado-Startups/geothermal-reactor` initialized; Bastion CI + Ruleset `#30667285` (`ci / ci-ok`, `voice-check`, `secret scan`, `DCO`), Board `#70`, and Discussions `#1..#4` created |
-| `2026-12-27` | Plan, Vision, Gates & Wiki (`PR #1`) | Upgraded to `GeoCore` + Pod/Stack/Plant plan, full `01_vision/` dossier, `check_repo_integrity.py`, `cloud-test.yml` (`python: "3.12"`), `pages.yml`, templates, 7 visual `wiki/` pages, 14 Board `#70` cards, and Issues `#5..#8` |
+| `2026-12-27` | Plan, Vision, Gates & Wiki (`PR #12`) | Upgraded to `GeoCore` + Pod/Stack/Plant plan, full `01_vision/` dossier, `check_repo_integrity.py` (closes `#10`), `cloud-test.yml` (`python: "3.12"`), `pages.yml`, templates, 7 visual `wiki/` pages, 14 Board `#70` cards, and Issues `#5..#8` |

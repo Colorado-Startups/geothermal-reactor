@@ -90,7 +90,8 @@ PURE_BLACK_PATTERNS = (
 
 # Catch external CDN asset/script/font loads inside viewer/ (.html/.css/.js).
 EXTERNAL_CDN_PATTERNS = (
-    re.compile(r"""(?:src|href)\s*=\s*["']https?://(?!(?:github\.com|colorado-startups\.github\.io))""", re.IGNORECASE),
+    re.compile(r"""src\s*=\s*["']https?://""", re.IGNORECASE),
+    re.compile(r"""href\s*=\s*["']https?://(?!(?:github\.com|colorado-startups\.github\.io)(?:/|["'#?]|$))""", re.IGNORECASE),
     re.compile(r"""@import\s+(?:url\()?["']?https?://""", re.IGNORECASE),
     re.compile(r"""url\(\s*["']?https?://""", re.IGNORECASE),
 )
@@ -260,6 +261,8 @@ def self_test() -> int:
         # External CDN check
         for bad_cdn in (
             '<script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"></script>',
+            '<script src="https://github.com/evil/script.js"></script>',
+            '<link rel="stylesheet" href="https://github.com.evil.example/style.css">',
             '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter">',
             '@import url("https://unpkg.com/pkg/style.css");',
         ):
