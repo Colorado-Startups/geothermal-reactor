@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "asset": "05_3d_vision/blender/generate_geocore_scenes.py",
+      "tool": "Blender 4.x Python (procedural)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original procedural cutaway geometry script for Colorado-Startups/geothermal-reactor (pod, stack, plant) using the Brand Prism #001970 navy floor palette."
+    },
+    {
+      "asset": "03_hardware/mechanical_cad/geocore_chassis.py",
+      "tool": "build123d (parametric CAD-as-code)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original parametric mechanical envelope definitions for shared GeoCore skid, pod (10 kW to 5 MW), stack (5 to 50 MW), and plant (50 MW to 1+ GW)."
+    },
+    {
+      "asset": "03_hardware/thermodynamics/sco2_brayton_starter.py",
+      "tool": "Python 3 stdlib (optional lazy CoolProp 8.1.0 bridge)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original first-principles Carnot/Brayton, dry-cooling air-fin, and 60 to 140 C district thermal bus screening script targeting 0 potable water consumed."
+    },
+    {
+      "asset": "03_hardware/subsurface/closed_loop_borehole_sim.py",
+      "tool": "Python 3 stdlib (GEOPHIRES-X & OpenGeoSys schema alignment)",
+      "license": "CC0-1.0 OR 0BSD",
+      "ai_generated": false,
+      "source_notes": "Original closed-loop conductive drawdown and Earth-Battery screening script aligned with NLR (formerly NREL) NatLabRockies/GEOPHIRES-X@aa77e51 and OpenGeoSys."
+    }
+  ]
+}
