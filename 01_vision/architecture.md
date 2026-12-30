@@ -2,7 +2,7 @@
 
 **One modular planetary-heat reactor core (`GeoCore`) scaling across 3 form factors: Pod (`10 kW to 5 MW`), Stack (`5 to 50 MW` dispatchable), and Plant (`50 MW to 1+ GW` firm baseload).**
 
-This specification defines the community reference architecture for `Colorado-Startups/geothermal-reactor`, a joint effort of **Therma Mesa** (formerly Therma Caldera) and **Colorado Compute**. Target numbers below are **horizon design goals** (Clock 3, 2031 to 2046) unless attributed to a published source in [`research_atlas.md`](research_atlas.md).
+This specification defines the community reference architecture for `Colorado-Startups/geothermal-reactor`, a joint effort of **Therma Mesa** ([`thermamesa.co`](https://thermamesa.co)) and **Colorado Compute**. Target numbers below are **horizon design goals** (Clock 3, 2031 to 2046) unless attributed to a published source in [`research_atlas.md`](research_atlas.md).
 
 ```mermaid
 flowchart TB
@@ -56,7 +56,7 @@ Reliability and community protection are first-class engineering subsystems, not
 
 ## Official Brand Prism palette (for 3D viewer and visuals)
 
-Verified from `Colorado-Startups/brand` (`tokens/brand_tokens.yaml`, `v5.10.0` to `v5.12.0`). Pure black (`#000`, `#000000`, `rgb(0,0,0)`, `black`, `#131A33`) is forbidden.
+Verified from `Colorado-Startups/brand` (`tokens/brand_tokens.yaml`, `v6.1.0`, Decisions 152 and 153). Pure black (`#000`, `#000000`, `rgb(0,0,0)`, `black`, `#131A33`) is forbidden.
 
 | Token | Hex | Usage |
 | --- | --- | --- |

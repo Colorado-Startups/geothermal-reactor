@@ -1,6 +1,6 @@
 # Geothermal Reactor Wiki
 
-Welcome to the community wiki for **Geothermal Reactor**, the open-source joint project of **[Therma Mesa](https://github.com/Colorado-Startups/therma-mesa)** (formerly Therma Caldera) and **Colorado Compute**.
+Welcome to the community wiki for **Geothermal Reactor**, the open-source joint project of **[Therma Mesa](https://github.com/Colorado-Startups/therma-mesa)** ([`thermamesa.co`](https://thermamesa.co)) and **Colorado Compute**.
 
 ```mermaid
 flowchart TB

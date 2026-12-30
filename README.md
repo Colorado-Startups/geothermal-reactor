@@ -4,7 +4,7 @@
 
 Geothermal Reactor invites geologists, drilling engineers, thermodynamicists, CAD builders, 3D artists, AI/quantum materials researchers, and curious peers to design a modular `GeoCore` that taps deep dry rock and supercritical earth heat anywhere on Earth: 24/7 firm clean power, zero municipal drinking water waste, and dispatchable earth-battery storage.
 
-Home region: **[Therma Mesa](https://github.com/Colorado-Startups/therma-mesa)** (formerly Therma Caldera).
+Home region: **[Therma Mesa](https://github.com/Colorado-Startups/therma-mesa)** ([`thermamesa.co`](https://thermamesa.co)).
 
 ```mermaid
 flowchart TB
