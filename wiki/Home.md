@@ -19,6 +19,8 @@ flowchart TB
 
 ## Quick links
 
+- **[Interactive 3D Explorer](https://colorado-startups.github.io/geothermal-reactor/)** (live Three.js GeoCore viewer)
+- Shipped folders (`PR #15`, `43352713`): [`02_challenges/`](https://github.com/Colorado-Startups/geothermal-reactor/tree/main/02_challenges), [`03_hardware/`](https://github.com/Colorado-Startups/geothermal-reactor/tree/main/03_hardware), and [`05_3d_vision/`](https://github.com/Colorado-Startups/geothermal-reactor/tree/main/05_3d_vision)
 - [Project Board #70](https://github.com/orgs/Colorado-Startups/projects/70) (14 mini-plan cards)
 - [GitHub Discussions (#1 to #4)](https://github.com/Colorado-Startups/geothermal-reactor/discussions)
 - [GitHub Issues (#5 to #8)](https://github.com/Colorado-Startups/geothermal-reactor/issues) (off-board quick fixes)
