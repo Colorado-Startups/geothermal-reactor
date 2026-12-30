@@ -7,6 +7,7 @@
 
 ---
 
+- [Interactive 3D Explorer](https://colorado-startups.github.io/geothermal-reactor/)
 - [GitHub Repo](https://github.com/Colorado-Startups/geothermal-reactor)
 - [Project Board #70](https://github.com/orgs/Colorado-Startups/projects/70)
 - [Discussions (#1 to #4)](https://github.com/Colorado-Startups/geothermal-reactor/discussions)
