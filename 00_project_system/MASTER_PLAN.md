@@ -1,7 +1,7 @@
 # Geothermal Reactor Master Plan
 
 - **Initialized:** 2026-12-27
-- **Region:** [Therma Mesa](https://github.com/Colorado-Startups/therma-mesa) (formerly Therma Caldera)
+- **Region:** [Therma Mesa](https://github.com/Colorado-Startups/therma-mesa) (live hub [`thermamesa.co`](https://thermamesa.co))
 - **Project Board:** [Project #70 ("Geothermal Reactor")](https://github.com/orgs/Colorado-Startups/projects/70) (14 mini-plan cards)
 - **Architecture:** Unified Modular `GeoCore` scaling across 3 form factors: **Pod** (`10 kW to 5 MW` + district heat), **Stack** (`5 to 50 MW` dispatchable + `6 to 24 h` Earth-Battery), and **Plant** (`50 MW to 1+ GW` firm baseload & Colorado Compute Campuses)
 - **Bench demonstrator goal:** Open parametric single-borehole closed-loop thermal simulation and 3D cutaway assembly benchmarked against public DOE/NLR (formerly NREL) datasets (`NatLabRockies/GEOPHIRES-X@aa77e51`)
