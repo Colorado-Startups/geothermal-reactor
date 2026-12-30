@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geothermal Reactor | Interactive 3D Explorer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23001970'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%2375E07C' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%2375E07C'/%3E%3C/svg%3E">
+  <meta name="description" content="Explore the open-source Geothermal Reactor (GeoCore) architecture across Pod, Stack, and Plant form factors with zero-potable-water dry cooling.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="crest" aria-hidden="true"></div>
+      <div>
+        <h1>Geothermal Reactor</h1>
+        <p class="subtitle">Therma Mesa · Deep crustal heat &amp; dry-cooled GeoCore (0 potable water goal)</p>
+      </div>
+    </div>
+
+    <nav class="form-switcher" aria-label="Form factor selector" role="tablist">
+      <button type="button" class="tab active" role="tab" aria-selected="true" data-form="pod">Pod</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-form="stack">Stack</button>
+      <button type="button" class="tab" role="tab" aria-selected="false" data-form="plant">Plant</button>
+    </nav>
+
+    <div class="top-links">
+      <a href="https://github.com/Colorado-Startups/geothermal-reactor" class="link-btn">GitHub</a>
+      <a href="https://github.com/Colorado-Startups/geothermal-reactor/wiki" class="link-btn">Wiki</a>
+      <a href="https://github.com/Colorado-Startups/geothermal-reactor/discussions" class="link-btn accent">Join</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section class="viewport-wrap" aria-label="Interactive 3D geothermal reactor viewport">
+      <canvas id="scene-canvas" tabindex="0" aria-label="3D model canvas. Drag to rotate, scroll to zoom, or click subsystems below."></canvas>
+
+      <div class="hud-top">
+        <span id="form-badge" class="badge">Pod · 10 kW to 5 MW + 60-140 C heat</span>
+        <span id="clock-badge" class="badge badge-clock">Clock 1/2 Closed-Loop -> Clock 3 Microbore</span>
+      </div>
+
+      <div class="controls-bar" role="region" aria-label="3D viewer controls">
+        <label class="slider-group" for="explode-range">
+          <span>Explode</span>
+          <input id="explode-range" type="range" min="0" max="100" value="18" aria-label="Exploded assembly amount">
+          <span id="explode-value" class="mono">18%</span>
+        </label>
+        <button type="button" id="toggle-pulses" class="ctrl-btn" aria-pressed="true">Pulses: On</button>
+        <button type="button" id="reset-camera" class="ctrl-btn">Reset view</button>
+      </div>
+    </section>
+
+    <aside class="sidebar" aria-label="Subsystems and open engineering challenges">
+      <section class="panel">
+        <h2>Click a subsystem</h2>
+        <p class="hint">Highlight any layer inside the 3D GeoCore cutaway to inspect its status, guardrails, and open challenge.</p>
+        <div id="subsystem-list" class="sub-list"></div>
+      </section>
+
+      <section class="panel detail-panel" id="detail-panel" aria-live="polite">
+        <p class="eyebrow" id="detail-clock">Clock 1 / 2 / 3</p>
+        <h2 id="detail-title">Modular GeoCore</h2>
+        <p id="detail-body">Every form factor shares the same open thermal-pressure interface with zero municipal drinking water consumed. Southwest Colorado relies on deep crustal heat, Florida Mesa hydrothermal aquifers, and Pagosa Springs (~140 F) heat, not a shallow volcano beneath Durango.</p>
+        <dl class="metrics" id="detail-metrics">
+          <div><dt>Target / Goal</dt><dd id="detail-goal">0 potable water gal</dd></div>
+          <div><dt>Challenge</dt><dd id="detail-challenge">CH-01 to CH-10</dd></div>
+        </dl>
+        <a id="detail-link" class="detail-cta" href="https://github.com/Colorado-Startups/geothermal-reactor/tree/main/02_challenges">View challenge spec</a>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div>a Colorado Startups project</div>
+    <div>A joint effort with Colorado Compute</div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

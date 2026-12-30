@@ -18,6 +18,10 @@ flowchart TB
 
 | Surface | Link | What lives there |
 | --- | --- | --- |
+| **Interactive 3D Explorer** | [GitHub Pages Viewer](https://colorado-startups.github.io/geothermal-reactor/) | Zero-CDN vendored Three.js `0.170.0` cutaway explorer (`viewer/`) across **Pod**, **Stack**, and **Plant** |
+| **Engineering Challenges** | [`02_challenges/`](02_challenges/README.md) | 10 open grand challenge specs (`CH-01` to `CH-10`) |
+| **Hardware & Sim Starters** | [`03_hardware/`](03_hardware/mechanical_cad/README.md) | `build123d` CAD (`mechanical_cad/`), `sCO2`/ORC dry-cooling (`thermodynamics/`), and closed-loop borehole starter (`subsurface/`) |
+| **3D Vision & Provenance** | [`05_3d_vision/`](05_3d_vision/README.md) | Procedural Blender cutaway generator (`blender/`) and validated `provenance.json` |
 | **Project Board** | [Project #70 ("Geothermal Reactor")](https://github.com/orgs/Colorado-Startups/projects/70) | 14 session-sized mini-plan cards (`Ideas`, `Next`, `Doing`, `Done` + `P0` to `P3`) |
 | **GitHub Discussions** | [Discussions (#1 to #4)](https://github.com/Colorado-Startups/geothermal-reactor/discussions) | Announcements, architecture ideas, research Q&A, and CAD/3D showcases |
 | **GitHub Issues** | [Issues (#5 to #8, #11)](https://github.com/Colorado-Startups/geothermal-reactor/issues) | Off-board bounded bugs, fact verifications, and tooling fixes |
